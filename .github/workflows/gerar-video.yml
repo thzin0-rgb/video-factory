@@ -15,6 +15,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Localizar a pasta do projeto (raiz ou subpasta)
+        run: |
+          P=$(find . -name proximo.py -not -path "./.git/*" | head -1)
+          if [ -z "$P" ]; then echo "proximo.py não encontrado no repositório"; exit 1; fi
+          echo "APP_DIR=$(dirname "$P")" >> "$GITHUB_ENV"
+          echo "Projeto em: $(dirname "$P")"
+
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
@@ -23,18 +30,19 @@ jobs:
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
 
       - name: Instalar dependências
-        run: pip install -r requirements.txt
+        run: pip install -r "$APP_DIR/requirements.txt"
 
       - name: Gerar o próximo vídeo
         env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
-        run: python proximo.py --font "DejaVu Sans"
+        run: python "$APP_DIR/proximo.py" --font "DejaVu Sans"
 
       - name: Guardar vídeo (baixe em Actions > execução > Artifacts)
         uses: actions/upload-artifact@v4
         with:
           name: video
-          path: saida/*.mp4
+          path: ${{ env.APP_DIR }}/saida/*.mp4
           retention-days: 14
           if-no-files-found: ignore
 
@@ -42,5 +50,5 @@ jobs:
         run: |
           git config user.name "github-actions"
           git config user.email "actions@users.noreply.github.com"
-          git add usados.json
+          git add "$APP_DIR/usados.json"
           git diff --cached --quiet || (git commit -m "roteiro usado" && git push)
