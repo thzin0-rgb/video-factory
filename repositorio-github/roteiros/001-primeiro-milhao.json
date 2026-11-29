@@ -1,0 +1,11 @@
+{
+  "title": "3 erros que travam seu primeiro milhão",
+  "voice": "pt-BR-AntonioNeural",
+  "scenes": [
+    { "keyword": "money saving", "text": "Você sabia que a maioria das pessoas nunca chega ao primeiro milhão por causa de três erros simples?" },
+    { "keyword": "credit card", "text": "Erro número um: gastar antes de investir. Pague a si mesmo primeiro, todo mês, assim que o salário cair." },
+    { "keyword": "calculator budget", "text": "Erro número dois: não saber para onde vai o dinheiro. Anote seus gastos por trinta dias e você vai se surpreender." },
+    { "keyword": "stock market chart", "text": "Erro número três: deixar tudo parado na poupança. Renda fixa com liquidez já rende mais que isso." },
+    { "keyword": "city sunrise", "text": "Comece pequeno, seja constante e deixe o tempo trabalhar por você. Siga para mais dicas." }
+  ]
+}

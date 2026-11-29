@@ -1,0 +1,26 @@
+{
+  "title": "Como negociar dívidas",
+  "voice": "pt-BR-AntonioNeural",
+  "scenes": [
+    {
+      "keyword": "phone call negotiation",
+      "text": "Negociar dívida não é vergonha. É o primeiro passo para voltar ao controle."
+    },
+    {
+      "keyword": "budget calculation",
+      "text": "Antes de ligar, descubra quanto você consegue pagar por mês sem comprometer o essencial."
+    },
+    {
+      "keyword": "handshake business",
+      "text": "Fale direto com o credor, peça desconto à vista e compare com o parcelamento."
+    },
+    {
+      "keyword": "contract reading",
+      "text": "Peça tudo por escrito e confira juros, multa e valor total antes de aceitar."
+    },
+    {
+      "keyword": "fresh start sunrise",
+      "text": "Só feche o acordo se a parcela couber no orçamento. Acordo que quebra piora tudo."
+    }
+  ]
+}

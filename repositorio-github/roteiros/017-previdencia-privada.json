@@ -1,0 +1,26 @@
+{
+  "title": "Previdência privada: olhe as taxas",
+  "voice": "pt-BR-FranciscaNeural",
+  "scenes": [
+    {
+      "keyword": "retirement couple",
+      "text": "Previdência privada é boa ou ruim? Depende muito das taxas."
+    },
+    {
+      "keyword": "magnifying glass fees",
+      "text": "Fique de olho em duas: a taxa de administração e a taxa de carregamento."
+    },
+    {
+      "keyword": "tax document",
+      "text": "Existem duas tabelas de imposto de renda, a progressiva e a regressiva, e a escolha muda quanto você paga no resgate."
+    },
+    {
+      "keyword": "long road horizon",
+      "text": "Ela costuma fazer mais sentido para objetivos de longo prazo, quando você não vai mexer no dinheiro."
+    },
+    {
+      "keyword": "legal disclaimer paper",
+      "text": "Conteúdo educativo. Compare produtos e, se precisar, consulte um profissional certificado."
+    }
+  ]
+}

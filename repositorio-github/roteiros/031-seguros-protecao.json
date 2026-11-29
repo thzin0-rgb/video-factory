@@ -1,0 +1,26 @@
+{
+  "title": "Seguro: proteja o que construiu",
+  "voice": "pt-BR-FranciscaNeural",
+  "scenes": [
+    {
+      "keyword": "umbrella rain",
+      "text": "Uma emergência grande pode destruir anos de economia. Seguro é proteção, não desperdício."
+    },
+    {
+      "keyword": "car accident insurance",
+      "text": "Pense no que mais pesaria no seu bolso se algo acontecesse: saúde, carro, casa ou sua renda."
+    },
+    {
+      "keyword": "family home",
+      "text": "Quem tem dependentes deve avaliar um seguro de vida que proteja a família."
+    },
+    {
+      "keyword": "comparing quotes",
+      "text": "Compare coberturas, franquias e preços em mais de uma seguradora."
+    },
+    {
+      "keyword": "sunset calm",
+      "text": "Proteger o que você construiu também faz parte da saúde financeira."
+    }
+  ]
+}

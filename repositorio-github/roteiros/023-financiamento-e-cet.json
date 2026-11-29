@@ -1,0 +1,26 @@
+{
+  "title": "Financiamento: olhe o CET",
+  "voice": "pt-BR-FranciscaNeural",
+  "scenes": [
+    {
+      "keyword": "car keys",
+      "text": "Vai financiar um carro ou um imóvel? Olhe para o CET, e não só para a parcela."
+    },
+    {
+      "keyword": "contract fine print",
+      "text": "O Custo Efetivo Total soma juros, tarifas, seguros e impostos. É o preço real do crédito."
+    },
+    {
+      "keyword": "comparing bank offers",
+      "text": "Peça o CET em pelo menos três instituições e compare em condições iguais."
+    },
+    {
+      "keyword": "down payment saving",
+      "text": "Uma entrada maior reduz o valor financiado e os juros que você vai pagar."
+    },
+    {
+      "keyword": "long calendar months",
+      "text": "Parcela pequena em prazo enorme pode custar muito mais caro no final."
+    }
+  ]
+}

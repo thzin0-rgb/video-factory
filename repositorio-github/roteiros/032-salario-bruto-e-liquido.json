@@ -1,0 +1,26 @@
+{
+  "title": "Salário bruto x líquido",
+  "voice": "pt-BR-AntonioNeural",
+  "scenes": [
+    {
+      "keyword": "payslip document",
+      "text": "Por que o salário que cai na conta é menor do que o combinado? Bruto e líquido."
+    },
+    {
+      "keyword": "document calculator",
+      "text": "O salário bruto é o valor total. O líquido é o que sobra depois dos descontos."
+    },
+    {
+      "keyword": "tax percent",
+      "text": "Entre os descontos estão a contribuição ao INSS e, dependendo da faixa, o imposto de renda."
+    },
+    {
+      "keyword": "budget plan",
+      "text": "Planeje o orçamento sempre pelo valor líquido, que é o dinheiro que você realmente tem."
+    },
+    {
+      "keyword": "job offer handshake",
+      "text": "Antes de aceitar uma proposta, calcule quanto vai cair na sua conta."
+    }
+  ]
+}

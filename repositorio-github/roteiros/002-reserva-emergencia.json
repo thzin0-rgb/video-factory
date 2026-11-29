@@ -1,0 +1,10 @@
+{
+  "title": "Reserva de emergência em 3 passos",
+  "voice": "pt-BR-FranciscaNeural",
+  "scenes": [
+    { "keyword": "worried person bills", "text": "Se você perder a renda amanhã, por quanto tempo consegue se manter?" },
+    { "keyword": "piggy bank", "text": "Passo um: defina sua meta. O ideal é de seis a doze meses do seu custo de vida." },
+    { "keyword": "bank app phone", "text": "Passo dois: automatize. Programe uma transferência no dia em que o salário cai." },
+    { "keyword": "peaceful sunset", "text": "Passo três: deixe em um investimento seguro com liquidez diária. Durma tranquilo." }
+  ]
+}

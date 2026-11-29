@@ -1,0 +1,26 @@
+{
+  "title": "Score de crédito",
+  "voice": "pt-BR-FranciscaNeural",
+  "scenes": [
+    {
+      "keyword": "credit score meter",
+      "text": "O score de crédito mostra para o mercado se você costuma pagar em dia."
+    },
+    {
+      "keyword": "paying bills online",
+      "text": "Pagar as contas em dia é o hábito que mais pesa."
+    },
+    {
+      "keyword": "documents id",
+      "text": "Mantenha seus dados atualizados e evite ficar com o nome negativado."
+    },
+    {
+      "keyword": "approved credit card",
+      "text": "Um score melhor pode ajudar a conseguir crédito com juros menores."
+    },
+    {
+      "keyword": "steady steps",
+      "text": "Score se constrói com hábito, não com truque. Seja constante."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Educação financeira para filhos",
+  "voice": "pt-BR-AntonioNeural",
+  "scenes": [
+    {
+      "keyword": "kids piggy bank",
+      "text": "Educação financeira começa em casa, e quanto mais cedo, melhor."
+    },
+    {
+      "keyword": "child supermarket",
+      "text": "Leve a criança ao mercado e explique por que você escolhe um produto em vez de outro."
+    },
+    {
+      "keyword": "child coins",
+      "text": "Uma mesada pequena ensina a escolher: gastar agora ou guardar para algo maior."
+    },
+    {
+      "keyword": "child saving toy",
+      "text": "Deixe que ela guarde para um brinquedo que queira. Esperar também é uma lição."
+    },
+    {
+      "keyword": "parent child smiling",
+      "text": "Você não ensina só com palavras. As crianças copiam o que você faz com o dinheiro."
+    }
+  ]
+}

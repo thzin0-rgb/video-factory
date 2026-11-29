@@ -1,0 +1,10 @@
+{
+  "title": "Juros compostos em 30 segundos",
+  "voice": "pt-BR-AntonioNeural",
+  "scenes": [
+    { "keyword": "growing plant time lapse", "text": "Juros compostos são juros sobre juros, e o tempo é o ingrediente secreto." },
+    { "keyword": "coins stack", "text": "Guardar cem reais por mês por trinta anos rende muito mais do que o total que você depositou." },
+    { "keyword": "clock", "text": "Quem começa cedo precisa investir menos. Cada ano de atraso custa caro." },
+    { "keyword": "city skyline", "text": "O melhor momento para começar foi ontem. O segundo melhor é hoje." }
+  ]
+}

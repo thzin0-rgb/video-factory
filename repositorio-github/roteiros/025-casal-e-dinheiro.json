@@ -1,0 +1,26 @@
+{
+  "title": "Casal e dinheiro",
+  "voice": "pt-BR-FranciscaNeural",
+  "scenes": [
+    {
+      "keyword": "couple talking",
+      "text": "Dinheiro é uma das maiores causas de briga entre casais. Conversar cedo evita muita dor de cabeça."
+    },
+    {
+      "keyword": "couple budget table",
+      "text": "Coloquem todas as rendas e despesas na mesa, sem julgamento."
+    },
+    {
+      "keyword": "couple planning future",
+      "text": "Definam metas juntos: viagem, reserva, casa própria."
+    },
+    {
+      "keyword": "coins balance",
+      "text": "Dividam as contas de forma justa, proporcional à renda de cada um."
+    },
+    {
+      "keyword": "coffee conversation",
+      "text": "Marquem uma conversa mensal de dez minutos para revisar. Pequeno hábito, grande diferença."
+    }
+  ]
+}

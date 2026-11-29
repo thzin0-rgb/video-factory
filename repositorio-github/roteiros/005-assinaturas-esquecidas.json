@@ -1,0 +1,26 @@
+{
+  "title": "Assinaturas esquecidas",
+  "voice": "pt-BR-FranciscaNeural",
+  "scenes": [
+    {
+      "keyword": "smartphone subscriptions",
+      "text": "Quantas assinaturas você paga todo mês sem nem lembrar que existem?"
+    },
+    {
+      "keyword": "streaming tv remote",
+      "text": "Streaming, aplicativos, academia, armazenamento na nuvem. Parecem pequenos, mas juntos pesam."
+    },
+    {
+      "keyword": "bank statement",
+      "text": "Abra o extrato dos últimos três meses e liste cada cobrança que se repete."
+    },
+    {
+      "keyword": "cancel button phone",
+      "text": "Cancele o que você não usou no último mês. Se sentir falta, assine de novo."
+    },
+    {
+      "keyword": "savings growth",
+      "text": "Cem reais por mês a menos em assinaturas são mil e duzentos reais por ano no seu bolso."
+    }
+  ]
+}

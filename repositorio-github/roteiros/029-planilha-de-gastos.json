@@ -1,0 +1,26 @@
+{
+  "title": "Planilha de gastos simples",
+  "voice": "pt-BR-FranciscaNeural",
+  "scenes": [
+    {
+      "keyword": "spreadsheet laptop",
+      "text": "Uma planilha simples resolve mais do que muitos aplicativos complicados."
+    },
+    {
+      "keyword": "columns notes",
+      "text": "Crie colunas para data, descrição, categoria e valor. Só isso."
+    },
+    {
+      "keyword": "receipts desk",
+      "text": "Anote cada gasto no mesmo dia, para não esquecer nada."
+    },
+    {
+      "keyword": "pie chart",
+      "text": "No fim do mês, some por categoria e veja onde o dinheiro realmente foi."
+    },
+    {
+      "keyword": "lightbulb idea",
+      "text": "Você vai descobrir ralos que nem imaginava. Conhecer os números é o primeiro passo para mudar."
+    }
+  ]
+}

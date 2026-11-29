@@ -1,0 +1,26 @@
+{
+  "title": "Parcelado sem juros é de graça?",
+  "voice": "pt-BR-AntonioNeural",
+  "scenes": [
+    {
+      "keyword": "store installments",
+      "text": "Parcelado sem juros é mesmo de graça? Nem sempre."
+    },
+    {
+      "keyword": "price tag sale",
+      "text": "Muitas vezes o preço à vista é menor. Pergunte sempre se há desconto no pagamento à vista."
+    },
+    {
+      "keyword": "calendar months",
+      "text": "Várias parcelas pequenas se acumulam e comprometem a renda dos próximos meses."
+    },
+    {
+      "keyword": "budget limit",
+      "text": "Some todas as parcelas que você já assumiu antes de fazer uma nova compra."
+    },
+    {
+      "keyword": "warning sign",
+      "text": "Uma boa regra é manter as parcelas bem abaixo de um terço da sua renda."
+    }
+  ]
+}

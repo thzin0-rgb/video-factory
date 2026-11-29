@@ -1,0 +1,26 @@
+{
+  "title": "Férias sem dívida",
+  "voice": "pt-BR-AntonioNeural",
+  "scenes": [
+    {
+      "keyword": "beach vacation",
+      "text": "Dá para viajar sem voltar endividado. Planeje as férias antes de reservar."
+    },
+    {
+      "keyword": "travel budget notebook",
+      "text": "Some tudo: passagem, hospedagem, alimentação, passeios e uma folga para imprevistos."
+    },
+    {
+      "keyword": "saving monthly jar",
+      "text": "Divida o total pelos meses que faltam e guarde esse valor todo mês, como se fosse uma conta."
+    },
+    {
+      "keyword": "compare prices laptop",
+      "text": "Compare preços e prefira pagar à vista com o dinheiro que você já juntou."
+    },
+    {
+      "keyword": "relaxing hammock",
+      "text": "Viajar com o dinheiro guardado é descansar de verdade, sem fatura esperando."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "CDB e FGC",
+  "voice": "pt-BR-AntonioNeural",
+  "scenes": [
+    {
+      "keyword": "bank building",
+      "text": "CDB é um título em que você empresta dinheiro ao banco, e o banco devolve com juros."
+    },
+    {
+      "keyword": "shield protection",
+      "text": "O FGC protege o investidor até duzentos e cinquenta mil reais por CPF e por instituição."
+    },
+    {
+      "keyword": "magnifying glass documents",
+      "text": "Mas proteção não é desculpa para ignorar a saúde do banco. Pesquise a instituição."
+    },
+    {
+      "keyword": "percent chart",
+      "text": "Compare rentabilidade, prazo e liquidez. Nem todo CDB permite resgate quando você quiser."
+    },
+    {
+      "keyword": "legal disclaimer paper",
+      "text": "Conteúdo educativo. Não é recomendação de investimento."
+    }
+  ]
+}

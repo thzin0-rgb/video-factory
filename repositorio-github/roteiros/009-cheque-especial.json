@@ -1,0 +1,26 @@
+{
+  "title": "Cheque especial: cuidado",
+  "voice": "pt-BR-FranciscaNeural",
+  "scenes": [
+    {
+      "keyword": "overdraft bank app",
+      "text": "Entrar no cheque especial parece ajuda, mas costuma ser dinheiro muito caro."
+    },
+    {
+      "keyword": "interest percentage",
+      "text": "Os juros são altos e cobrados todos os dias em que você fica no negativo."
+    },
+    {
+      "keyword": "emergency fund jar",
+      "text": "Ele serve para emergência real e por poucos dias, não para fechar o mês."
+    },
+    {
+      "keyword": "bank loan alternative",
+      "text": "Se precisar de crédito, compare antes. Algumas modalidades, como o consignado, costumam ter juros menores."
+    },
+    {
+      "keyword": "peaceful morning coffee",
+      "text": "E monte uma reserva para nunca depender dele. Seu eu do futuro agradece."
+    }
+  ]
+}

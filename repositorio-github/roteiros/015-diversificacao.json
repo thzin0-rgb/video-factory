@@ -1,0 +1,26 @@
+{
+  "title": "Diversificação",
+  "voice": "pt-BR-FranciscaNeural",
+  "scenes": [
+    {
+      "keyword": "eggs basket",
+      "text": "Nunca coloque todos os ovos na mesma cesta. Essa frase é sobre diversificação."
+    },
+    {
+      "keyword": "investor thinking",
+      "text": "Concentrar tudo em um único ativo faz seu patrimônio depender de uma só coisa dar certo."
+    },
+    {
+      "keyword": "puzzle pieces",
+      "text": "Diversificar é espalhar entre classes diferentes, como renda fixa, ações e fundos imobiliários."
+    },
+    {
+      "keyword": "steady growth",
+      "text": "Isso não elimina o risco, mas reduz o estrago quando uma parte vai mal."
+    },
+    {
+      "keyword": "legal disclaimer paper",
+      "text": "Conteúdo educativo. Não é recomendação de investimento."
+    }
+  ]
+}

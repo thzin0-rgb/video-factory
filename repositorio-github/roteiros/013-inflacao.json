@@ -1,0 +1,26 @@
+{
+  "title": "Inflação: por que seu dinheiro vale menos",
+  "voice": "pt-BR-FranciscaNeural",
+  "scenes": [
+    {
+      "keyword": "supermarket prices",
+      "text": "Por que o mesmo dinheiro compra cada vez menos coisas no mercado? Por causa da inflação."
+    },
+    {
+      "keyword": "price tag",
+      "text": "A inflação é o aumento geral dos preços ao longo do tempo, medida no Brasil pelo IPCA."
+    },
+    {
+      "keyword": "money jar dust",
+      "text": "Dinheiro parado perde poder de compra. Mil reais hoje não compram o mesmo daqui a dez anos."
+    },
+    {
+      "keyword": "growth chart",
+      "text": "Por isso investir não é luxo. É a forma de tentar, no mínimo, acompanhar a inflação."
+    },
+    {
+      "keyword": "smartphone sharing",
+      "text": "Guarde este vídeo e compartilhe com quem ainda deixa tudo parado."
+    }
+  ]
+}

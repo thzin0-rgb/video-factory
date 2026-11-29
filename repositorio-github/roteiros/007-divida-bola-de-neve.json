@@ -1,0 +1,26 @@
+{
+  "title": "Dívidas: método bola de neve",
+  "voice": "pt-BR-FranciscaNeural",
+  "scenes": [
+    {
+      "keyword": "stressed man bills",
+      "text": "Com várias dívidas, parece que você nunca sai do lugar. Existe um método para destravar."
+    },
+    {
+      "keyword": "list notebook pen",
+      "text": "Passo um: liste todas as dívidas, com valor, juros e parcela mínima."
+    },
+    {
+      "keyword": "snow rolling hill",
+      "text": "Passo dois, bola de neve: pague o mínimo de todas e coloque o dinheiro extra na menor dívida."
+    },
+    {
+      "keyword": "celebration checkmark",
+      "text": "Quando a menor for quitada, o valor dela vai para a próxima. A bola vai crescendo."
+    },
+    {
+      "keyword": "climbing mountain",
+      "text": "Outra opção é atacar primeiro a dívida com os maiores juros, que sai mais barato no total. Escolha a que mantém você firme."
+    }
+  ]
+}
