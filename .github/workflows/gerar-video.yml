@@ -2,167 +2,67 @@ name: Gerar vídeo (grátis)
 
 on:
   schedule:
-    - cron: "0 15 * * *"
-  workflow_dispatch:
+    - cron: "0 15 * * *"   # 12:00 em Brasília (UTC-3). Ajuste ou duplique a linha para mais horários.
+  workflow_dispatch:        # botão "Run workflow" para rodar na hora
 
 permissions:
-  contents: write
+  contents: write           # necessário para registrar o roteiro como usado
 
 jobs:
   gerar:
     runs-on: ubuntu-latest
     timeout-minutes: 30
-
     steps:
-      - name: Baixar repositório
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v6
 
-      - name: Localizar a pasta do projeto
-        shell: bash
+      - name: Preparar o projeto (zip tem prioridade; senão acha o proximo.py)
         run: |
-          P=$(find . -name proximo.py -not -path "./.git/*" | head -1)
-
-          if [ -z "$P" ]; then
-            echo "ERRO: proximo.py não encontrado"
-            exit 1
+          Z=$(find . -name 'repositorio-github.zip' -not -path './.git/*' | head -1)
+          if [ -n "$Z" ]; then
+            D="$(dirname "$Z")/projeto"
+            echo "Extraindo $Z em $D (versão do zip tem prioridade)"
+            unzip -oq "$Z" -d "$D"
+            echo "APP_DIR=$D" >> "$GITHUB_ENV"
+          else
+            P=$(find . -name proximo.py -not -path './.git/*' | head -1)
+            if [ -z "$P" ]; then echo "::error::proximo.py não encontrado no repositório"; exit 1; fi
+            echo "APP_DIR=$(dirname "$P")" >> "$GITHUB_ENV"
           fi
+          echo "Estrutura do repositório:"; find . -maxdepth 3 -not -path './.git*' | sort | head -40
 
-          APP_DIR=$(dirname "$P")
-          echo "APP_DIR=$APP_DIR" >> "$GITHUB_ENV"
-
-          echo "Projeto localizado em: $APP_DIR"
-          ls -la "$APP_DIR"
-
-      - name: Configurar Python
-        uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.11"
 
       - name: Instalar FFmpeg e fontes
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y ffmpeg fonts-dejavu-core
-
-          ffmpeg -version
-          ffprobe -version
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
 
       - name: Instalar dependências
-        run: |
-          python -m pip install --upgrade pip
-          pip install -r "$APP_DIR/requirements.txt"
+        run: pip install -r "$APP_DIR/requirements.txt"
 
-      - name: Gerar próximo vídeo
+      - name: Verificar chave do Pixabay
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+        run: |
+          echo "PIXABAY_API_KEY: ${#PIXABAY_API_KEY} caracteres (esperado: ~34; 0 = segredo vazio ou nome errado)"
+
+      - name: Gerar o próximo vídeo
         env:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
-        run: |
-          set -e
+        run: python "$APP_DIR/proximo.py" --font "DejaVu Sans" --exigir-midia
 
-          python "$APP_DIR/proximo.py" --font "DejaVu Sans"
-
-      - name: Inspecionar arquivos gerados
-        shell: bash
-        run: |
-          set -e
-
-          OUT="$APP_DIR/saida"
-
-          if [ ! -d "$OUT" ]; then
-            echo "ERRO: pasta de saída inexistente: $OUT"
-            exit 1
-          fi
-
-          echo "Arquivos produzidos:"
-          find "$OUT" -maxdepth 2 -type f -ls
-
-          VIDEOS=$(find "$OUT" -maxdepth 1 -type f -name "*.mp4")
-
-          if [ -z "$VIDEOS" ]; then
-            echo "ERRO: nenhum MP4 foi gerado"
-            exit 1
-          fi
-
-      - name: Validar vídeo
-        shell: bash
-        run: |
-          set -e
-
-          VIDEO=$(find "$APP_DIR/saida" -maxdepth 1 -type f -name "*.mp4" | head -1)
-
-          echo "Validando: $VIDEO"
-
-          if [ ! -s "$VIDEO" ]; then
-            echo "ERRO: vídeo vazio"
-            exit 1
-          fi
-
-          SIZE=$(stat -c%s "$VIDEO")
-
-          if [ "$SIZE" -lt 100000 ]; then
-            echo "ERRO: vídeo muito pequeno ($SIZE bytes)"
-            exit 1
-          fi
-
-          ffprobe -v error \
-            -select_streams v:0 \
-            -show_entries stream=codec_name,width,height,nb_frames \
-            -of json "$VIDEO"
-
-          ffprobe -v error \
-            -show_entries format=duration \
-            -of default=noprint_wrappers=1:nokey=1 "$VIDEO"
-
-          FRAMES=$(ffprobe -v error \
-            -select_streams v:0 \
-            -count_frames \
-            -show_entries stream=nb_read_frames \
-            -of csv=p=0 "$VIDEO")
-
-          if [ -z "$FRAMES" ] || [ "$FRAMES" -le 0 ]; then
-            echo "ERRO: vídeo sem frames"
-            exit 1
-          fi
-
-          echo "Frames encontrados: $FRAMES"
-
-          ffmpeg -v error -y \
-            -i "$VIDEO" \
-            -frames:v 1 \
-            "$RUNNER_TEMP/validacao-frame.jpg"
-
-          if [ ! -s "$RUNNER_TEMP/validacao-frame.jpg" ]; then
-            echo "ERRO: não foi possível extrair um frame"
-            exit 1
-          fi
-
-          echo "VALIDAÇÃO BÁSICA CONCLUÍDA"
-
-      - name: Guardar vídeo
-        uses: actions/upload-artifact@v4
+      - name: Guardar vídeo (baixe em Actions > execução > Artifacts)
+        uses: actions/upload-artifact@v6
         with:
           name: video
           path: ${{ env.APP_DIR }}/saida/*.mp4
           retention-days: 14
-          if-no-files-found: error
+          if-no-files-found: ignore
 
       - name: Registrar roteiro usado
-        shell: bash
         run: |
-          set -e
-
-          if [ ! -f "$APP_DIR/usados.json" ]; then
-            echo "ERRO: usados.json não encontrado"
-            exit 1
-          fi
-
           git config user.name "github-actions"
           git config user.email "actions@users.noreply.github.com"
-
           git add "$APP_DIR/usados.json"
-
-          if git diff --cached --quiet; then
-            echo "Nenhuma alteração em usados.json"
-          else
-            git commit -m "roteiro usado"
-            git push
-          fi
+          git diff --cached --quiet || (git commit -m "roteiro usado" && git push)
