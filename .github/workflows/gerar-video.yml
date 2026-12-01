@@ -56,7 +56,10 @@ jobs:
         uses: actions/upload-artifact@v6
         with:
           name: video
-          path: ${{ env.APP_DIR }}/saida/*.mp4
+          path: |
+            ${{ env.APP_DIR }}/saida/*.mp4
+            ${{ env.APP_DIR }}/saida/*_capa.jpg
+            ${{ env.APP_DIR }}/saida/*.txt
           retention-days: 14
           if-no-files-found: ignore
 
